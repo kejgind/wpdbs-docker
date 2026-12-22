@@ -195,6 +195,14 @@ sudo docker compose run --rm wp-cli search-replace 'old-domain' 'new-domain'
 sudo docker compose run --rm wp-cli cache flush
 ```
 
+WP-CLI 3 runs plugin commands as wp-admin by default, so a plugin's admin redirect can end them silently: right after WooCommerce is activated, the next `plugin install` exits 0 and installs nothing. `wp-new-store` sites get a `wp-cli.yml` that prevents this; for a site set up by hand, create the same file next to `wp-config.php`:
+
+```yaml
+context: cli
+apache_modules:
+  - mod_rewrite # lets `rewrite structure --hard` write .htaccess
+```
+
 ## Email (Mailpit)
 
 All outgoing WordPress mail is caught by Mailpit — nothing is sent externally.
