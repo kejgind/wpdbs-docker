@@ -239,7 +239,7 @@ Real-time log viewer for all running Docker containers.
 
 ## Updates
 
-Image tags follow the major/minor line and pick up patches on every pull: `traefik:v3.7`, `mysql:8.4` (LTS), `phpmyadmin:5.2`, `axllent/mailpit:v1`, `amir20/dozzle:v11`. For a new major/minor, read the changelog, bump the tag in `compose.yml`, commit and push.
+Image tags follow the major/minor line and pick up patches on every pull: `traefik:v3.8`, `mysql:8.4` (LTS), `phpmyadmin:5.2`, `axllent/mailpit:v1`, `amir20/dozzle:v11`. For a new major/minor, read the changelog, bump the tag in `compose.yml`, commit and push.
 
 ```bash
 cd ~/WebApps/env-manage/local_infra
